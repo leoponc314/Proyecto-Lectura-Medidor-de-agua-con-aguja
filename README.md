@@ -30,13 +30,13 @@
 [**Video de envío de imágenes a AWS** ](https://www.youtube.com/watch?v=5pOGKuQ3ijE)
 
 <p align="center">
-  <img src="Imagenes y videos/Implementacion_2.jpg" width="600" alt="I2">
+  <img src="Imagenes y videos/Implementacion_2.jpg" width="300" alt="I2">
 </p>
 <p align="center">
-  <img src="Imagenes y videos/Implementacion_5.jpg" width="600" alt="I5">
+  <img src="Imagenes y videos/Implementacion_5.jpg" width="300" alt="I5">
 </p>
 <p align="center">
-  <img src="Imagenes y videos/mvp.jpg" width="600" alt="mvp">
+  <img src="Imagenes y videos/mvp.jpg" width="300" alt="mvp">
 </p>
 
 La ESP32-CAM fue programada mediante Arduino para funcionar como un servidor de captura. Ante una solicitud HTTP desde la Raspberry Pi, el dispositivo obtiene y entrega una imagen actual del medidor. Esta implementación permitió separar las funciones de captura y procesamiento, facilitando la evolución independiente de ambos componentes.
@@ -87,10 +87,10 @@ Para validar el funcionamiento del prototipo, utilicé un sensor de flujo **YF-S
 
 A diferencia del sistema desarrollado mediante visión por computadora, este sensor requiere instalarse directamente en la tubería, permitiendo medir el volumen de agua que circula a través de él. Su función fue proporcionar una medición de referencia independiente del procesamiento visual del medidor.
 <p align="center">
-  <img src="Imagenes y videos/Sensor_Componente.jpg" width="600" alt="mvp">
+  <img src="Imagenes y videos/Sensor_Componente.jpg" width="300" alt="mvp">
 </p>
 <p align="center">
-  <img src="Imagenes y videos/Sensor_Instalado.jpg" width="600" alt="mvp">
+  <img src="Imagenes y videos/Sensor_Instalado.jpg" width="300" alt="mvp">
 </p>
 
 ## ⚙️ Calibración del sensor físico
