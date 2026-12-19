@@ -86,28 +86,30 @@ posterior análisis.
 Para validar el funcionamiento del prototipo, utilicé un sensor de flujo **YF-S201**, conectado a una placa **ESP8266**.
 
 A diferencia del sistema desarrollado mediante visión por computadora, este sensor requiere instalarse directamente en la tubería, permitiendo medir el volumen de agua que circula a través de él. Su función fue proporcionar una medición de referencia independiente del procesamiento visual del medidor.
+<p align="center">
+  <img src="Imagenes y videos/Sensor_Componente.jpg" width="600" alt="mvp">
+</p>
+<p align="center">
+  <img src="Imagenes y videos/Sensor_Instalado.jpg" width="600" alt="mvp">
+</p>
 
-![Sensor de flujo YF-S201 instalado](assets/sensor-referencia.png)
-
-*Figura 5.25 de la memoria: Sensor de referencia instalado en el lavamanos.*
-
-### ⚙️ 2. Calibración del sensor físico
+## ⚙️ Calibración del sensor físico
 
 Antes de realizar las pruebas, fue necesario calibrar el sensor YF-S201.
 
+▶️ [Ver calibración física](https://github.com/LeoPonce2001/PMM13_MVP_LecturaMedidor/blob/ae6f0626766339bd4c1f47689cfb8e4466c512d6/Censado/Video_SensorFlow_Fisico.mp4)
+
 Para ello, utilicé un recipiente con un volumen conocido de **2 litros**.
 
-El procedimiento consistió en:
+Demostración de las mediciones obtenidas por el sensor
+de flujo y su visualización en ThingSpeak. 
 
-1. Permitir el paso de agua a través del sensor.
-2. Registrar los pulsos detectados mediante la ESP8266.
-3. Convertir los pulsos en volumen consumido.
-4. Comparar el resultado con los 2 litros del recipiente.
-5. Ajustar el factor de calibración hasta obtener una medición cercana al volumen conocido.
+▶️ [Ver consola y ThingSpeak](https://github.com/LeoPonce2001/PMM13_MVP_LecturaMedidor/blob/ae6f0626766339bd4c1f47689cfb8e4466c512d6/Censado/Video_SensorFlow_Consola.mp4)
+
 
 Este procedimiento permitió utilizar el YF-S201 como referencia experimental para evaluar el desempeño del sistema de censado IoT.
 
-### 📊 3. Evaluación del consumo de agua
+## 📊 Evaluación del consumo de agua
 
 Una vez calibrado el sensor, realicé **20 eventos de consumo durante un período de 24 horas**.
 
@@ -124,15 +126,17 @@ Para cada evento se registraron:
 
 El volumen del sistema IoT se calculó mediante la diferencia entre las lecturas acumuladas inicial y final del medidor.
 
+▶️ [Ver medición experimental](https://youtu.be/rni4OqyQadg)
+
 Los resultados permitieron evaluar cuantitativamente el comportamiento de la solución.
 
-### 📈 4. Resultados experimentales
+### 📈 Resultados experimentales
 
 La evaluación permitió comprobar que el sistema de visión por computadora era capaz de seguir las variaciones del consumo de agua registradas durante los eventos experimentales.
 
-![Resultados de validación del sistema IoT](assets/resultados.png)
-
-*Figura 5.26 de la memoria: Volúmenes estimados por el sistema IoT y registrados por el sensor de referencia durante 20 eventos de consumo.*
+<p align="center">
+  <img src="Imagenes y videos/Litros_consumidos_IoT_vs_YF-S201.png" width="600" alt="mvp">
+</p>
 
 ### ✅ Indicadores de desempeño
 
@@ -156,31 +160,12 @@ El error absoluto medio fue de **0,42 litros por evento**, mientras que el sesgo
 Esta diferencia se relaciona principalmente con:
 
 - El procesamiento de imágenes mediante capturas discretas.
-- Las diferencias temporales entre los instantes de medición.
-- La ubicación física del medidor domiciliario respecto del sensor de referencia.
 
-A pesar de estas limitaciones, el sistema logró mantener una relación coherente con las variaciones reales del consumo durante las pruebas.
-
----
-
-## 💡 Conclusión | Modernización mediante Computer Vision
-
-El desarrollo y la validación experimental demostraron la viabilidad de digitalizar las lecturas de un medidor de agua domiciliario analógico mediante una solución externa basada en visión por computadora e IoT.
-
-La implementación permitió:
-
-- ✅ Obtener lecturas digitales sin reemplazar el medidor existente.
-- ✅ Automatizar la captura y el procesamiento de imágenes.
-- ✅ Integrar reconocimiento numérico y análisis geométrico de la aguja.
-- ✅ Mantener coherencia temporal mediante reglas de validación.
-- ✅ Transmitir lecturas hacia servicios cloud mediante MQTT.
-- ✅ Estimar variaciones de consumo en un entorno domiciliario real.
-
-Los resultados respaldan el uso del sistema como una alternativa tecnológica para el seguimiento del consumo de agua, con una frecuencia de observación superior a la lectura mensual tradicional.
+A pesar de estas limitaciones, el sistema logró mantener una relación coherente con las variaciones reales del consumo durante las pruebas. Los resultados respaldan el uso del sistema como una alternativa tecnológica para el seguimiento del consumo de agua.
 
 **El principal aporte de esta solución consiste en demostrar que es posible modernizar infraestructura analógica existente mediante la integración de sistemas embebidos, visión por computadora y servicios IoT, sin intervenir la instalación hidráulica del medidor.**
 
-La solución constituye un prototipo funcional validado experimentalmente, con ad a diferentes medidores.
+La solución constituye un prototipo funcional validado experimentalmente en un medidor.
 
 
 
