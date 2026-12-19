@@ -9,7 +9,9 @@
 **<br>
 ### ¿Cómo modernizar un medidor de agua analógico sin reemplazarlo ni intervenir la infraestructura hidráulica existente?
 <br>
-🚀 Mi trabajo se centró en el diseño, implementación e integración de un sistema de censado no obstructivo, capaz de capturar imágenes de un medidor de agua domiciliario, procesarlas mediante visión por computadora y transformar su información visual en lecturas digitales. La solución combina hardware, procesamiento de imágenes, sistemas embebidos y servicios cloud para habilitar un monitoreo del consumo con mayor frecuencia que la lectura mensual tradicional.
+🚀 Mi trabajo se centró en el diseño, implementación e integración de un sistema de censado no obstructivo, capaz de capturar imágenes de un medidor de agua domiciliario, procesarlas mediante visión por computadora y transformar su información visual en lecturas digitales. La solución combina hardware, procesamiento de imágenes, sistemas embebidos y servicios cloud para habilitar un monitoreo del consumo con mayor frecuencia que la lectura mensual tradicional
+<br>
+<img src="imagenes/arquitectura.png" width="600" alt="Imagenes y videos/DiagramaSensor.png">
 <br>
 
 ### Objetivos
