@@ -28,11 +28,15 @@
 **Altura de 12 cm:** configuración física del módulo.
 **Iluminación integrada:** control de las condiciones de captura.
 
-<br>
+<p align="center">
+  <img src="Imagenes y videos/Implementacion1.png" width="600" alt="Arquitectura casa">
+</p>
 <p align="center">
   <img src="Imagenes y videos/DiagramaSensor.png" width="600" alt="Arquitectura casa">
 </p>
-
+<p align="center">
+  <img src="Imagenes y videos/DiagramaSensor.png" width="600" alt="Arquitectura casa">
+</p>
 La ESP32-CAM fue programada mediante Arduino para funcionar como un servidor de captura. Ante una solicitud HTTP desde la Raspberry Pi, el dispositivo obtiene y entrega una imagen actual del medidor. Esta implementación permitió separar las funciones de captura y procesamiento, facilitando la evolución independiente de ambos componentes.
 
 
