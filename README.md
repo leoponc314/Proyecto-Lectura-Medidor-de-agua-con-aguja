@@ -1,5 +1,5 @@
-# Proyecto Lectura Medidor de agua con aguja
-## 💧 Leonardo Antonio Ponce Toledo SmartWater 💧
+# Proyecto Lectura Medidor de agua con aguja SmartWater
+## 💧 Autor: Leonardo Antonio Ponce Toledo 💧
 ### Proyecto multidisciplinario de ingeniería enfocado en el desarrollo de un producto mínimo viable (MVP) para la lectura automatizada de medidores mediante técnicas de visión por computadora y procesamiento de imágenes. El código es necesario obtenerlo del autor.
 **Computer Vision · Python · Raspberry Pi · ESP32-CAM · AWS IoT Core · MQTT · HTTPS**
 
