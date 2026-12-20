@@ -40,7 +40,7 @@
       <b>Configuración</b>
     </td>
     <td align="center">
-      <img src="Imagenes y videos/mvp.jpg" width="250"><br>
+      <img src="Imagenes y videos/Implementacion_3.jpg" width="300"><br>
       <b>MVP fisíco</b>
     </td>
     <td align="center">
@@ -70,6 +70,28 @@ La imagen es procesada mediante un flujo de visión por computadora desarrollado
   operaciones morfológicas y análisis geométrico para identificar
   la posición de la aguja e interpretar su valor.
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="Imagenes y videos/d8_color.jpg" width="250"><br>
+      <b>Captura último digito</b>
+    </td>
+    <td align="center">
+      <img src="Imagenes y videos/d8_prep.jpg" width="150"><br>
+      <b>Entrada a modelo de numeros</b>
+    </td>
+    <td align="center">
+      <img src="Imagenes y videos/d8_fullboxed.jpg" width="300"><br>
+      <b>ROI</b>
+    </td>
+    <td align="center">
+      <img src="Imagenes y videos/debug_mask.png" width="250"><br>
+      <b>Máscara de aguja</b>
+    </td>
+  </tr>
+</table>
+  
+
 ### 🔄 Interpretación y validación de lecturas
 
 Los resultados del contador numérico y de la aguja se integran
@@ -98,12 +120,19 @@ posterior análisis.
 Para validar el funcionamiento del prototipo, utilicé un sensor de flujo **YF-S201**, conectado a una placa **ESP8266**.
 
 A diferencia del sistema desarrollado mediante visión por computadora, este sensor requiere instalarse directamente en la tubería, permitiendo medir el volumen de agua que circula a través de él. Su función fue proporcionar una medición de referencia independiente del procesamiento visual del medidor.
-<p align="center">
-  <img src="Imagenes y videos/Sensor_Componente.jpg" width="300" alt="mvp">
-</p>
-<p align="center">
-  <img src="Imagenes y videos/Sensor_Instalado.jpg" width="300" alt="mvp">
-</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="Imagenes y videos/Sensor_Componente.jpg" width="250"><br>
+      <b>Componentes del sensor de flujo</b>
+    </td>
+    <td align="center">
+      <img src="Imagenes y videos/Sensor_Instalado.jpg"" width="250"><br>
+      <b>Sensor de referencia instalado</b>
+    </td>
+  </tr>
+</table>
 
 ## ⚙️ Calibración del sensor físico
 
